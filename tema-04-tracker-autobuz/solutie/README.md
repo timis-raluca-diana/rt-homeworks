@@ -137,4 +137,4 @@ mvn -q compile exec:java
 ```
 (sau se rulează clasa `VehicleConsumer` din IntelliJ). Aplicația cere în consolă linia, sensul, stația și minutele de mers pe jos până la stația aleasă.
 
-Pentru verificar, ccu un client MQTT (de exemplu MQTTX) abonat la `ssatr/timis-raluca/#` se văd mesajele `STARE;distanța` la fiecare 2 secunde, iar la apăsarea BOOT apare `BOARDED` pe `.../events`. Placa poate fi testată și fără aplicație, publicând manual mesaje pe `.../commands`, de exemplu `LEAVE_NOW;800` sau `ARRIVING;80`.
+Pentru verificare, cu un client MQTT (de exemplu MQTTX) abonat la `ssatr/timis-raluca/#` se văd mesajele `STARE;distanța` la fiecare 2 secunde, iar la apăsarea BOOT apare `BOARDED` pe `.../events`. Placa poate fi testată și fără aplicație, publicând manual mesaje pe `.../commands`, de exemplu `LEAVE_NOW;800` sau `ARRIVING;80`.
